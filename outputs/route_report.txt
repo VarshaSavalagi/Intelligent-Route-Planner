@@ -1,0 +1,14 @@
+INTELLIGENT ROUTE PLANNER REPORT
+==================================================
+
+BFS : ['A', 'B', 'C', 'D', 'G', 'E', 'F']
+
+DFS : ['A', 'B', 'C', 'E', 'D', 'F', 'G']
+
+Shortest Path : A -> C -> E -> F
+
+Distance : 10
+
+Alternative Routes
+(10, ['A', 'C', 'E', 'F'])
+(12, ['A', 'C', 'G', 'F'])
