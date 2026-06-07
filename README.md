@@ -275,7 +275,7 @@ Intelligent-Route-Planner
 ## Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/intelligent-route-planner.git
+git clone https://github.com/VarshaSavalagi/Intelligent-Route-Planner.git
 ```
 
 ---
